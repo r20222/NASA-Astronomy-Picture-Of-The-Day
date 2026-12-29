@@ -15,7 +15,7 @@
 	// dit stukje js kan straks misschien in layout komen?
 	// Format date to this format: Aug 29, 2026
 	const formattedDateApodPhoto = $derived(
-		new Date(data.dataApod.date).toLocaleDateString('en-US', {
+		new Date(data.dataApod[0].date).toLocaleDateString('en-US', {
 			month: 'short',
 			day: 'numeric',
 			year: 'numeric'
